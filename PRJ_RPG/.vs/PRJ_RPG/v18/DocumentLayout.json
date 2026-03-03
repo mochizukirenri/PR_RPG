@@ -1,0 +1,137 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\GameDev\\Unity\\Projects\\RPG game\\PRJ_RPG\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{BC1B582E-604F-1EB0-3F84-011E7C0C6C5E}|Assembly-CSharp.csproj|c:\\gamedev\\unity\\projects\\rpg game\\prj_rpg\\assets\\scripts\\monobehaviour\\movementcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BC1B582E-604F-1EB0-3F84-011E7C0C6C5E}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\monobehaviour\\movementcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC1B582E-604F-1EB0-3F84-011E7C0C6C5E}|Assembly-CSharp.csproj|C:\\GameDev\\Unity\\Projects\\RPG game\\PRJ_RPG\\assets\\scripts\\monobehaviour\\character.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BC1B582E-604F-1EB0-3F84-011E7C0C6C5E}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\monobehaviour\\character.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC1B582E-604F-1EB0-3F84-011E7C0C6C5E}|Assembly-CSharp.csproj|C:\\GameDev\\Unity\\Projects\\RPG game\\PRJ_RPG\\Assets\\Scripts\\MonoBehaviour\\Player.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BC1B582E-604F-1EB0-3F84-011E7C0C6C5E}|Assembly-CSharp.csproj|solutionrelative:Assets\\Scripts\\MonoBehaviour\\Player.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC1B582E-604F-1EB0-3F84-011E7C0C6C5E}|Assembly-CSharp.csproj|c:\\gamedev\\unity\\projects\\rpg game\\prj_rpg\\assets\\scripts\\monobehaviour\\healthbar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BC1B582E-604F-1EB0-3F84-011E7C0C6C5E}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\monobehaviour\\healthbar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC1B582E-604F-1EB0-3F84-011E7C0C6C5E}|Assembly-CSharp.csproj|C:\\GameDev\\Unity\\Projects\\RPG game\\PRJ_RPG\\assets\\scripts\\scrptableobjects\\hitpoints.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BC1B582E-604F-1EB0-3F84-011E7C0C6C5E}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\scrptableobjects\\hitpoints.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC1B582E-604F-1EB0-3F84-011E7C0C6C5E}|Assembly-CSharp.csproj|C:\\GameDev\\Unity\\Projects\\RPG game\\PRJ_RPG\\assets\\scripts\\scrptableobjects\\item.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BC1B582E-604F-1EB0-3F84-011E7C0C6C5E}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\scrptableobjects\\item.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC1B582E-604F-1EB0-3F84-011E7C0C6C5E}|Assembly-CSharp.csproj|C:\\GameDev\\Unity\\Projects\\RPG game\\PRJ_RPG\\assets\\scripts\\monobehaviour\\consumable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BC1B582E-604F-1EB0-3F84-011E7C0C6C5E}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\monobehaviour\\consumable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Item.cs",
+              "DocumentMoniker": "C:\\GameDev\\Unity\\Projects\\RPG game\\PRJ_RPG\\Assets\\Scripts\\ScrptableObjects\\Item.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\ScrptableObjects\\Item.cs",
+              "ToolTip": "C:\\GameDev\\Unity\\Projects\\RPG game\\PRJ_RPG\\Assets\\Scripts\\ScrptableObjects\\Item.cs",
+              "RelativeToolTip": "Assets\\Scripts\\ScrptableObjects\\Item.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAIAAAAAAAAAA==",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAADBSURBVDhPY2AYBQwMDAwMN17c\u002BO\u002B1yv2/4ETe/9aLLf7feHH9P7L8vHNz4XxkNhxYLzb/33yo4T8DAwND06GG/16r3FEUCU7khfOR2QwMDAyMMMH3\u002BZ8ZYYK6czX/X06\u002Bzjjv3Nz/xYcLkNXDgausO8OqoDUQPeimogN8LmBC5pADsBqgO1fzPwM0wGA2Ck7kRWGHrQtBuMRzlfv/5sONkEA83PjferEF0YHIwACNRqtF5v8FJ/L\u002B91zpRno0jnAAAA95Yu0ct6ifAAAAAElFTkSuQmCC",
+              "WhenOpened": "2026-03-03T05:15:48.226Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MovementController.cs",
+              "DocumentMoniker": "C:\\GameDev\\Unity\\Projects\\RPG game\\PRJ_RPG\\Assets\\Scripts\\MonoBehaviour\\MovementController.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\MonoBehaviour\\MovementController.cs",
+              "ToolTip": "C:\\GameDev\\Unity\\Projects\\RPG game\\PRJ_RPG\\Assets\\Scripts\\MonoBehaviour\\MovementController.cs",
+              "RelativeToolTip": "Assets\\Scripts\\MonoBehaviour\\MovementController.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-03T07:26:19.543Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "HealthBar.cs",
+              "DocumentMoniker": "C:\\GameDev\\Unity\\Projects\\RPG game\\PRJ_RPG\\Assets\\Scripts\\MonoBehaviour\\HealthBar.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\MonoBehaviour\\HealthBar.cs",
+              "ToolTip": "C:\\GameDev\\Unity\\Projects\\RPG game\\PRJ_RPG\\Assets\\Scripts\\MonoBehaviour\\HealthBar.cs",
+              "RelativeToolTip": "Assets\\Scripts\\MonoBehaviour\\HealthBar.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-03T05:15:48.237Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "HitPoints.cs",
+              "DocumentMoniker": "C:\\GameDev\\Unity\\Projects\\RPG game\\PRJ_RPG\\Assets\\Scripts\\ScrptableObjects\\HitPoints.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\ScrptableObjects\\HitPoints.cs",
+              "ToolTip": "C:\\GameDev\\Unity\\Projects\\RPG game\\PRJ_RPG\\Assets\\Scripts\\ScrptableObjects\\HitPoints.cs",
+              "RelativeToolTip": "Assets\\Scripts\\ScrptableObjects\\HitPoints.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAXAAAAAAAAAA==",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAADBSURBVDhPY2AYBQwMDAwMN17c\u002BO\u002B1yv2/4ETe/9aLLf7feHH9P7L8vHNz4XxkNhxYLzb/33yo4T8DAwND06GG/16r3FEUCU7khfOR2QwMDAyMMMH3\u002BZ8ZYYK6czX/X06\u002Bzjjv3Nz/xYcLkNXDgausO8OqoDUQPeimogN8LmBC5pADsBqgO1fzPwM0wGA2Ck7kRWGHrQtBuMRzlfv/5sONkEA83PjferEF0YHIwACNRqtF5v8FJ/L\u002B91zpRno0jnAAAA95Yu0ct6ifAAAAAElFTkSuQmCC",
+              "WhenOpened": "2026-03-03T05:15:48.245Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Character.cs",
+              "DocumentMoniker": "C:\\GameDev\\Unity\\Projects\\RPG game\\PRJ_RPG\\Assets\\Scripts\\MonoBehaviour\\Character.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\MonoBehaviour\\Character.cs",
+              "ToolTip": "C:\\GameDev\\Unity\\Projects\\RPG game\\PRJ_RPG\\Assets\\Scripts\\MonoBehaviour\\Character.cs",
+              "RelativeToolTip": "Assets\\Scripts\\MonoBehaviour\\Character.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-03T05:15:48.245Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Consumable.cs",
+              "DocumentMoniker": "C:\\GameDev\\Unity\\Projects\\RPG game\\PRJ_RPG\\Assets\\Scripts\\MonoBehaviour\\Consumable.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\MonoBehaviour\\Consumable.cs",
+              "ToolTip": "C:\\GameDev\\Unity\\Projects\\RPG game\\PRJ_RPG\\Assets\\Scripts\\MonoBehaviour\\Consumable.cs",
+              "RelativeToolTip": "Assets\\Scripts\\MonoBehaviour\\Consumable.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAABAAAAAAAAAA==",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAADBSURBVDhPY2AYBQwMDAwMN17c\u002BO\u002B1yv2/4ETe/9aLLf7feHH9P7L8vHNz4XxkNhxYLzb/33yo4T8DAwND06GG/16r3FEUCU7khfOR2QwMDAyMMMH3\u002BZ8ZYYK6czX/X06\u002Bzjjv3Nz/xYcLkNXDgausO8OqoDUQPeimogN8LmBC5pADsBqgO1fzPwM0wGA2Ck7kRWGHrQtBuMRzlfv/5sONkEA83PjferEF0YHIwACNRqtF5v8FJ/L\u002B91zpRno0jnAAAA95Yu0ct6ifAAAAAElFTkSuQmCC",
+              "WhenOpened": "2026-03-03T05:15:48.247Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Player.cs",
+              "DocumentMoniker": "C:\\GameDev\\Unity\\Projects\\RPG game\\PRJ_RPG\\Assets\\Scripts\\MonoBehaviour\\Player.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\MonoBehaviour\\Player.cs",
+              "ToolTip": "C:\\GameDev\\Unity\\Projects\\RPG game\\PRJ_RPG\\Assets\\Scripts\\MonoBehaviour\\Player.cs",
+              "RelativeToolTip": "Assets\\Scripts\\MonoBehaviour\\Player.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-03T05:15:48.247Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
